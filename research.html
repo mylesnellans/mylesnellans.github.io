@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research Projects · Myles Nellans</title>
+  <meta name="description" content="Myles Nellans — ecology and insect thermal physiology research at the University of Tennessee, Knoxville.">
+  <link rel="icon" href="images/github_profile_pic.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="index.html">Myles Nellans</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="research.html">Research Projects</a>
+      <a href="publications.html">Publications</a>
+      <a href="presentations.html">Presentations</a>
+      <a href="outreach.html">Outreach</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <header class="page-header band">
+    <div class="wrap">
+      <h1>Research Projects</h1>
+      <p>Projects I have worked on, from thermal physiology in the lab to long-term monitoring in the field.</p>
+    </div>
+  </header>
+
+  <!-- ============ PROJECT INDEX ============ -->
+  <nav class="wrap project-index" aria-label="Projects on this page">
+    <span>Jump to:</span>
+    <a href="#ctmax">Butterfly heat tolerance</a>
+    <a href="#vcardui">Painted lady rearing &amp; flight</a>
+    <a href="#fipr">Aquaculture water quality</a>
+    <a href="#nestbox">Nest-box monitoring</a>
+  </nav>
+
+  <!--
+    EDIT: each project is one <section class="project-section">. To add a project, copy a whole
+    section, give it a new id, and add a link for it in the "Jump to" list above.
+    A project with no photo: delete the <figure> and add the class "no-photo" to the section.
+  -->
+
+  <!-- ============ PROJECT 1 ============ -->
+  <section id="ctmax" class="project-section">
+    <div class="wrap">
+      <p class="project-num">Project 01</p>
+      <h2>Moisture × Temperature Effects on Butterfly Heat Tolerance</h2>
+      <div class="project-body">
+        <figure>
+          <img src="images/img_0961.jpg" alt="Painted lady butterfly in a petri dish held in a gloved hand" loading="lazy">
+          <figcaption>A butterfly before a CT<sub>max</sub> trial.</figcaption>
+        </figure>
+        <div>
+          <p>
+            How does water availability change an insect's ability to survive extreme heat? Wild-caught
+            adult butterflies get a standard acclimation period, then a short wet or dry treatment at
+            25 °C or 30 °C, right before a critical thermal maximum (CT<sub>max</sub>) trial. Mass is
+            recorded at each step to track water loss.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECT 2 ============ -->
+  <section id="vcardui" class="project-section alt">
+    <div class="wrap">
+      <p class="project-num">Project 02</p>
+      <h2>Painted Lady Rearing, Heritability &amp; Flight Performance</h2>
+      <div class="project-body">
+        <figure>
+          <img src="images/img_0256.jpg" alt="Rows of caterpillar rearing cups inside lab incubators" loading="lazy">
+          <figcaption>Larvae reared individually in environmental chambers.</figcaption>
+        </figure>
+        <div>
+          <p>
+            This project scales the pilot work up to a full rearing experiment. Caterpillars are
+            raised from early instars under wet or dry conditions at two temperatures, with
+            about 15 known families making up the main experimental generation.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECT 3 ============ -->
+  <section id="fipr" class="project-section no-photo">
+    <div class="wrap">
+      <p class="project-num">Project 03</p>
+      <h2>Long-Term Water Quality in an In-Pond Raceway Aquaculture System</h2>
+      <div class="project-body">
+        <!-- EDIT: add a pond photo here as a <figure> and remove "no-photo" from the section -->
+        <div>
+          <p>
+            An eight-year record of depth-profiled dissolved oxygen, oxygen saturation, and temperature
+            from a pond running a floating in-pond raceway system. Feeding intensity changed between
+            years, including an overfeeding year in 2021, so the data show how management choices
+            ripple through pond chemistry.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECT 4 ============ -->
+  <section id="nestbox" class="project-section alt">
+    <div class="wrap">
+      <p class="project-num">Project 04</p>
+      <h2>Nest-Box Monitoring</h2><!-- EDIT: real project name -->
+      <div class="project-body">
+        <figure>
+          <img src="images/img_7147.jpg" alt="Nest box labeled A4 containing a grass nest with five white eggs" loading="lazy">
+          <figcaption>A clutch in box A4.</figcaption>
+        </figure>
+        <div>
+          <!-- EDIT: describe the project -->
+          <p>
+            Regular checks of a nest-box trail, recording nest building, clutch size, hatching,
+            and fledging for each box over the breeding season.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="wrap footer">
+  <p>© <span id="yr">2026</span> Myles Nellans</p>
+</footer>
+
+<div class="lightbox" id="lightbox" hidden>
+  <button aria-label="Close">×</button>
+  <img alt="">
+  <p></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
